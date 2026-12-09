@@ -1,0 +1,60 @@
+{
+  "cases": [
+    {
+      "question": "loan",
+      "expected": [
+        "RegionalEnterpriseDevelopmentProgram"
+      ],
+      "actual": [
+        "RegionalEnterpriseDevelopmentProgram"
+      ],
+      "passed": true,
+      "seconds": 0.0036
+    },
+    {
+      "question": "training",
+      "expected": [
+        "BrainIntoBusiness"
+      ],
+      "actual": [
+        "BrainIntoBusiness"
+      ],
+      "passed": true,
+      "seconds": 0.0018
+    },
+    {
+      "question": "finance and training",
+      "expected": [
+        "BrainIntoBusiness",
+        "RegionalEnterpriseDevelopmentProgram"
+      ],
+      "actual": [
+        "BrainIntoBusiness",
+        "RegionalEnterpriseDevelopmentProgram"
+      ],
+      "passed": true,
+      "seconds": 0.0028
+    },
+    {
+      "question": "market",
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "seconds": 0.0014
+    },
+    {
+      "question": "ණය සහ පුහුණු",
+      "expected": [
+        "BrainIntoBusiness",
+        "RegionalEnterpriseDevelopmentProgram"
+      ],
+      "actual": [
+        "BrainIntoBusiness",
+        "RegionalEnterpriseDevelopmentProgram"
+      ],
+      "passed": true,
+      "seconds": 0.0036
+    }
+  ],
+  "pass_rate": 1.0
+}

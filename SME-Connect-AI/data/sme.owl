@@ -1,0 +1,1149 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/srilanka/sme-support"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/srilanka/sme-support"
+     versionIRI="http://www.semanticweb.org/srilanka/sme-support-v1">
+    <Prefix name="" IRI="http://www.semanticweb.org/srilanka/sme-support#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#AdvisorySupport"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AgricultureSector"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BusinessChallenge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BusinessSector"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DevelopmentProgram"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#District"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EducationalInstitution"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Enterprise"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Entrepreneur"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FinancialChallenge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FinancialInstitution"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FinancialScheme"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FinancialSupport"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FinancialSupportProgram"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GovernmentOrganization"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GrantScheme"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LoanScheme"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Location"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ManufacturingSector"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MarketAccessChallenge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MarketSupport"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MediumEnterprise"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MicroEnterprise"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Organization"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Province"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ServiceSector"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SkillChallenge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SmallEnterprise"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SupportService"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TechnologyChallenge"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TechnologySector"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TechnologySupport"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TourismSector"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TrainingSupport"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TrainingSupportProgram"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#applicableToSector"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#availableIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#collaboratesWith"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#facesChallenge"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasParticipant"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#locatedIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#operatesIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#organizedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#organizes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#ownedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#ownsEnterprise"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#participatesIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#providedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#providesScheme"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#providesSupport"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#requiresSupport"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#businessName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#employeeCount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#interestRate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#maximumLoanAmount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#programName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#registrationNumber"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#BrainIntoBusiness"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ClusterSectorDevelopmentProgram"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#EFriendsII"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#FinancialSupportService"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#GovernmentFundedLoanScheme"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NEDA"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RegionalEnterpriseDevelopmentProgram"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SMILEIII"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TrainingSupportService"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#UniversityOfColombo"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#UniversityOfKelaniya"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#UniversityOfMoratuwa"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#FinancialSupportProgram"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#DevelopmentProgram"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#providesSupport"/>
+                <Class IRI="#FinancialSupport"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#TrainingSupportProgram"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#DevelopmentProgram"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#providesSupport"/>
+                <Class IRI="#TrainingSupport"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#AdvisorySupport"/>
+        <Class IRI="#SupportService"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AgricultureSector"/>
+        <Class IRI="#BusinessSector"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#District"/>
+        <Class IRI="#Location"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EducationalInstitution"/>
+        <Class IRI="#Organization"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FinancialChallenge"/>
+        <Class IRI="#BusinessChallenge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FinancialInstitution"/>
+        <Class IRI="#Organization"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FinancialSupport"/>
+        <Class IRI="#SupportService"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FinancialSupportProgram"/>
+        <Class IRI="#DevelopmentProgram"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GovernmentOrganization"/>
+        <Class IRI="#Organization"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GrantScheme"/>
+        <Class IRI="#FinancialScheme"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LoanScheme"/>
+        <Class IRI="#FinancialScheme"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ManufacturingSector"/>
+        <Class IRI="#BusinessSector"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MarketAccessChallenge"/>
+        <Class IRI="#BusinessChallenge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MarketSupport"/>
+        <Class IRI="#SupportService"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MediumEnterprise"/>
+        <Class IRI="#Enterprise"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MicroEnterprise"/>
+        <Class IRI="#Enterprise"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Province"/>
+        <Class IRI="#Location"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ServiceSector"/>
+        <Class IRI="#BusinessSector"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SkillChallenge"/>
+        <Class IRI="#BusinessChallenge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SmallEnterprise"/>
+        <Class IRI="#Enterprise"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TechnologyChallenge"/>
+        <Class IRI="#BusinessChallenge"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TechnologySector"/>
+        <Class IRI="#BusinessSector"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TechnologySupport"/>
+        <Class IRI="#SupportService"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TourismSector"/>
+        <Class IRI="#BusinessSector"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TrainingSupport"/>
+        <Class IRI="#SupportService"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TrainingSupportProgram"/>
+        <Class IRI="#DevelopmentProgram"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#DevelopmentProgram"/>
+        <NamedIndividual IRI="#BrainIntoBusiness"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DevelopmentProgram"/>
+        <NamedIndividual IRI="#ClusterSectorDevelopmentProgram"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#LoanScheme"/>
+        <NamedIndividual IRI="#EFriendsII"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#FinancialSupport"/>
+        <NamedIndividual IRI="#FinancialSupportService"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#LoanScheme"/>
+        <NamedIndividual IRI="#GovernmentFundedLoanScheme"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#GovernmentOrganization"/>
+        <NamedIndividual IRI="#NEDA"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DevelopmentProgram"/>
+        <NamedIndividual IRI="#RegionalEnterpriseDevelopmentProgram"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#LoanScheme"/>
+        <NamedIndividual IRI="#SMILEIII"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TrainingSupport"/>
+        <NamedIndividual IRI="#TrainingSupportService"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#EducationalInstitution"/>
+        <NamedIndividual IRI="#UniversityOfColombo"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#EducationalInstitution"/>
+        <NamedIndividual IRI="#UniversityOfKelaniya"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#EducationalInstitution"/>
+        <NamedIndividual IRI="#UniversityOfMoratuwa"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#organizedBy"/>
+        <NamedIndividual IRI="#BrainIntoBusiness"/>
+        <NamedIndividual IRI="#NEDA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#providesSupport"/>
+        <NamedIndividual IRI="#BrainIntoBusiness"/>
+        <NamedIndividual IRI="#TrainingSupportService"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#organizedBy"/>
+        <NamedIndividual IRI="#ClusterSectorDevelopmentProgram"/>
+        <NamedIndividual IRI="#NEDA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#organizedBy"/>
+        <NamedIndividual IRI="#RegionalEnterpriseDevelopmentProgram"/>
+        <NamedIndividual IRI="#NEDA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#providesSupport"/>
+        <NamedIndividual IRI="#RegionalEnterpriseDevelopmentProgram"/>
+        <NamedIndividual IRI="#FinancialSupportService"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#programName"/>
+        <NamedIndividual IRI="#BrainIntoBusiness"/>
+        <Literal>Brain Into Business</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#programName"/>
+        <NamedIndividual IRI="#ClusterSectorDevelopmentProgram"/>
+        <Literal>Cluster/Sector Development Program</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#programName"/>
+        <NamedIndividual IRI="#RegionalEnterpriseDevelopmentProgram"/>
+        <Literal>Regional Enterprise Development Program</Literal>
+    </DataPropertyAssertion>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#organizedBy"/>
+        <ObjectProperty IRI="#organizes"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#ownedBy"/>
+        <ObjectProperty IRI="#ownsEnterprise"/>
+    </InverseObjectProperties>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#applicableToSector"/>
+        <Class IRI="#FinancialScheme"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#availableIn"/>
+        <Class IRI="#DevelopmentProgram"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#collaboratesWith"/>
+        <Class IRI="#DevelopmentProgram"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#facesChallenge"/>
+        <Class IRI="#Enterprise"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasParticipant"/>
+        <Class IRI="#DevelopmentProgram"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#locatedIn"/>
+        <Class IRI="#Enterprise"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#operatesIn"/>
+        <Class IRI="#Enterprise"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#organizedBy"/>
+        <Class IRI="#DevelopmentProgram"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#organizes"/>
+        <Class IRI="#Organization"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#ownedBy"/>
+        <Class IRI="#Enterprise"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#ownsEnterprise"/>
+        <Class IRI="#Entrepreneur"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#participatesIn"/>
+        <Class IRI="#Entrepreneur"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#providedBy"/>
+        <Class IRI="#FinancialScheme"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#providesScheme"/>
+        <Class IRI="#Organization"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#providesSupport"/>
+        <Class IRI="#DevelopmentProgram"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#requiresSupport"/>
+        <Class IRI="#Enterprise"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#applicableToSector"/>
+        <Class IRI="#BusinessSector"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#availableIn"/>
+        <Class IRI="#Location"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#collaboratesWith"/>
+        <Class IRI="#Organization"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#facesChallenge"/>
+        <Class IRI="#BusinessChallenge"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasParticipant"/>
+        <Class IRI="#Entrepreneur"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#locatedIn"/>
+        <Class IRI="#Location"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#operatesIn"/>
+        <Class IRI="#BusinessSector"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#organizedBy"/>
+        <Class IRI="#Organization"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#organizes"/>
+        <Class IRI="#DevelopmentProgram"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#ownedBy"/>
+        <Class IRI="#Entrepreneur"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#ownsEnterprise"/>
+        <Class IRI="#Enterprise"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#participatesIn"/>
+        <Class IRI="#DevelopmentProgram"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#providedBy"/>
+        <Class IRI="#Organization"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#providesScheme"/>
+        <Class IRI="#FinancialScheme"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#providesSupport"/>
+        <Class IRI="#SupportService"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#requiresSupport"/>
+        <Class IRI="#SupportService"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#businessName"/>
+        <Class IRI="#Enterprise"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#employeeCount"/>
+        <Class IRI="#Enterprise"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#interestRate"/>
+        <Class IRI="#FinancialScheme"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#maximumLoanAmount"/>
+        <Class IRI="#FinancialScheme"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#programName"/>
+        <Class IRI="#DevelopmentProgram"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#registrationNumber"/>
+        <Class IRI="#Enterprise"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#businessName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#employeeCount"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#interestRate"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#maximumLoanAmount"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#programName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#registrationNumber"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#DevelopmentProgram</IRI>
+        <Literal>A programme designed to support enterprise development in Sri Lanka.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DevelopmentProgram</IRI>
+        <Literal>Development Program</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AdvisorySupport</IRI>
+        <Literal>Advisory Support</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AgricultureSector</IRI>
+        <Literal>Agriculture Sector</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#BusinessChallenge</IRI>
+        <Literal>Business Challenge</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#BusinessSector</IRI>
+        <Literal>Business Sector</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#District</IRI>
+        <Literal>District</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#EducationalInstitution</IRI>
+        <Literal>Educational Institution</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Enterprise</IRI>
+        <Literal>Enterprise</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Entrepreneur</IRI>
+        <Literal>Entrepreneur</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FinancialChallenge</IRI>
+        <Literal>Financial Challenge</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FinancialInstitution</IRI>
+        <Literal>Financial Institution</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FinancialScheme</IRI>
+        <Literal>Financial Scheme</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FinancialSupport</IRI>
+        <Literal>Financial Support</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FinancialSupportProgram</IRI>
+        <Literal>Financial Support Program</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#GovernmentOrganization</IRI>
+        <Literal>Government Organization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#GrantScheme</IRI>
+        <Literal>Grant Scheme</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#LoanScheme</IRI>
+        <Literal>Loan Scheme</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Location</IRI>
+        <Literal>Location</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ManufacturingSector</IRI>
+        <Literal>Manufacturing Sector</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MarketAccessChallenge</IRI>
+        <Literal>Market Access Challenge</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MarketSupport</IRI>
+        <Literal>Market Support</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MediumEnterprise</IRI>
+        <Literal>Medium Enterprise</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MicroEnterprise</IRI>
+        <Literal>Micro Enterprise</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Organization</IRI>
+        <Literal>Organization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Province</IRI>
+        <Literal>Province</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ServiceSector</IRI>
+        <Literal>Service Sector</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SkillChallenge</IRI>
+        <Literal>Skill Challenge</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SmallEnterprise</IRI>
+        <Literal>Small Enterprise</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SupportService</IRI>
+        <Literal>Support Service</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TechnologyChallenge</IRI>
+        <Literal>Technology Challenge</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TechnologySector</IRI>
+        <Literal>Technology Sector</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TechnologySupport</IRI>
+        <Literal>Technology Support</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TourismSector</IRI>
+        <Literal>Tourism Sector</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TrainingSupport</IRI>
+        <Literal>Training Support</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TrainingSupportProgram</IRI>
+        <Literal>Training Support Program</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#applicableToSector</IRI>
+        <Literal>applicable To Sector</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#availableIn</IRI>
+        <Literal>available In</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#collaboratesWith</IRI>
+        <Literal>collaborates With</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#facesChallenge</IRI>
+        <Literal>faces Challenge</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasParticipant</IRI>
+        <Literal>has Participant</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#locatedIn</IRI>
+        <Literal>located In</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#operatesIn</IRI>
+        <Literal>operates In</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#organizedBy</IRI>
+        <Literal>organized By</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#organizes</IRI>
+        <Literal>organizes</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ownedBy</IRI>
+        <Literal>owned By</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ownsEnterprise</IRI>
+        <Literal>owns Enterprise</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#participatesIn</IRI>
+        <Literal>participates In</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#providedBy</IRI>
+        <Literal>provided By</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#providesScheme</IRI>
+        <Literal>provides Scheme</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#providesSupport</IRI>
+        <Literal>provides Support</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#requiresSupport</IRI>
+        <Literal>requires Support</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#businessName</IRI>
+        <Literal>business Name</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#employeeCount</IRI>
+        <Literal>employee Count</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#interestRate</IRI>
+        <Literal>interest Rate</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#maximumLoanAmount</IRI>
+        <Literal>maximum Loan Amount</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#programName</IRI>
+        <Literal>program Name</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#registrationNumber</IRI>
+        <Literal>registration Number</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#BrainIntoBusiness</IRI>
+        <Literal>Brain Into Business</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ClusterSectorDevelopmentProgram</IRI>
+        <Literal>Cluster/Sector Development Program</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#EFriendsII</IRI>
+        <Literal>E-Friends II</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FinancialSupportService</IRI>
+        <Literal>Financial Support Service</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#GovernmentFundedLoanScheme</IRI>
+        <Literal>Government Funded Loan Scheme</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#NEDA</IRI>
+        <Literal>NEDA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#RegionalEnterpriseDevelopmentProgram</IRI>
+        <Literal>Regional Enterprise Development Program</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SMILEIII</IRI>
+        <Literal>SMILE III</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TrainingSupportService</IRI>
+        <Literal>Training Support Service</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#UniversityOfColombo</IRI>
+        <Literal>University of Colombo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#UniversityOfKelaniya</IRI>
+        <Literal>University of Kelaniya</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#UniversityOfMoratuwa</IRI>
+        <Literal>University of Moratuwa</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#BusinessChallenge</IRI>
+        <Literal>A business-related difficulty or constraint that may affect an enterprise.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#BusinessSector</IRI>
+        <Literal>An economic sector in which an enterprise operates.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Enterprise</IRI>
+        <Literal>A business entity represented in the SME development and support domain.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Entrepreneur</IRI>
+        <Literal>A person who owns, develops, or participates in an enterprise or development programme.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#FinancialScheme</IRI>
+        <Literal>A financial assistance scheme available to support enterprise development.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Location</IRI>
+        <Literal>A geographic area used to represent where enterprises, programmes, or services are available.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Organization</IRI>
+        <Literal>An institution or organization involved in SME development, education, finance, or public support.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SupportService</IRI>
+        <Literal>A service intended to assist enterprises or entrepreneurs with development needs.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#TrainingSupportProgram</IRI>
+        <Literal>A development programme that provides at least one training support service.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#FinancialSupportProgram</IRI>
+        <Literal>A development programme that provides at least one financial support service.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#MicroEnterprise</IRI>
+        <Literal>A more specific category of enterprise representing a micro enterprise.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SmallEnterprise</IRI>
+        <Literal>A more specific category of enterprise representing a small enterprise.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#MediumEnterprise</IRI>
+        <Literal>A more specific category of enterprise representing a medium enterprise.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#applicableToSector</IRI>
+        <Literal>Relates a financial scheme to a business sector to which the scheme is applicable.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#availableIn</IRI>
+        <Literal>Relates a development programme to a location in which it is available.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#collaboratesWith</IRI>
+        <Literal>Relates a development programme to an organization with which it collaborates.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#facesChallenge</IRI>
+        <Literal>Relates an enterprise to a business challenge that it faces.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#hasParticipant</IRI>
+        <Literal>Relates a development programme to an entrepreneur who participates in it.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#locatedIn</IRI>
+        <Literal>Relates an enterprise to its location.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#operatesIn</IRI>
+        <Literal>Relates an enterprise to the business sector in which it operates.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#organizedBy</IRI>
+        <Literal>Relates a development programme to the organization that organizes it.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#organizes</IRI>
+        <Literal>Inverse of organizedBy; relates an organization to a development programme it organizes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ownedBy</IRI>
+        <Literal>Relates an enterprise to the entrepreneur who owns it.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ownsEnterprise</IRI>
+        <Literal>Relates an entrepreneur to an enterprise that the entrepreneur owns.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#participatesIn</IRI>
+        <Literal>Relates an entrepreneur to a development programme in which the entrepreneur participates.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#providedBy</IRI>
+        <Literal>Relates a financial scheme to the organization that provides it.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#providesScheme</IRI>
+        <Literal>Relates an organization to a financial scheme that it provides.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#providesSupport</IRI>
+        <Literal>Relates a development programme to a support service that it provides.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#requiresSupport</IRI>
+        <Literal>Relates an enterprise to a support service that it requires.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#businessName</IRI>
+        <Literal>Stores the human-readable business name of an enterprise.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#employeeCount</IRI>
+        <Literal>Stores the number of employees associated with an enterprise.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#interestRate</IRI>
+        <Literal>Stores the interest rate associated with a financial scheme.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#maximumLoanAmount</IRI>
+        <Literal>Stores the maximum loan amount associated with a financial scheme.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#programName</IRI>
+        <Literal>Stores the human-readable name of a development programme.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#registrationNumber</IRI>
+        <Literal>Stores the registration number of an enterprise.</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
